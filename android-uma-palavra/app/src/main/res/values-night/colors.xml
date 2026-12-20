@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kb_background">#FF1F1E24</color>
+    <color name="key_face">#FF6A6872</color>
+    <color name="key_face_alt">#FF3A3842</color>
+    <color name="key_pressed">#FF4A4852</color>
+    <color name="key_text">#FFFFFFFF</color>
+
+    <color name="strip_background">#FF1F1E24</color>
+    <color name="strip_text">#FFF2F0F5</color>
+    <color name="pill_face">#FF35333C</color>
+
+    <color name="accent">#FFFF9A4D</color>
+    <color name="accent_text">#FF1A1206</color>
+
+    <color name="page_background">#FF141319</color>
+    <color name="page_card">#FF1D1B23</color>
+    <color name="page_text">#FFF0EDF4</color>
+    <color name="page_muted">#FF9A94A6</color>
+    <color name="page_line">#FF2E2B36</color>
+</resources>

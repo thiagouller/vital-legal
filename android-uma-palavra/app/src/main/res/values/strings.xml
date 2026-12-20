@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uma Palavra</string>
+    <string name="ime_name">Uma Palavra — teclado</string>
+    <string name="subtype_pt">Português (Brasil)</string>
+
+    <string name="setup_title">Uma palavra por vez</string>
+    <string name="setup_body">Você escreve em português. A barra do teclado mostra a frase em inglês e acende uma palavra — com o português dela do lado. Toque no coração e ela fica guardada.</string>
+
+    <string name="step_enable">1. Ativar o teclado nos ajustes</string>
+    <string name="step_pick">2. Escolher ele como teclado atual</string>
+    <string name="step_model">3. Baixar o modelo de tradução</string>
+
+    <string name="btn_enable">Abrir os ajustes de teclado</string>
+    <string name="btn_pick">Trocar de teclado</string>
+    <string name="btn_model">Baixar modelo (uma vez só)</string>
+
+    <string name="model_absent">O modelo português→inglês ainda não está no aparelho.</string>
+    <string name="model_downloading">Baixando o modelo… isso leva alguns instantes.</string>
+    <string name="model_ready">Modelo pronto. Daqui pra frente o teclado traduz sem internet.</string>
+    <string name="model_failed">Não deu para baixar o modelo. Confira a conexão e tente de novo.</string>
+
+    <string name="vocab_title">Palavras guardadas</string>
+    <string name="vocab_empty">Nenhuma ainda. Toque no coração da barra do teclado enquanto escreve.</string>
+    <string name="vocab_clear">Limpar lista</string>
+
+    <string name="privacy_note">O teclado nunca traduz campo de senha, e-mail, telefone ou endereço, e nada do que você escreve sai do aparelho.</string>
+
+    <string name="cd_heart">Guardar esta palavra</string>
+    <string name="cd_toggle">Ligar ou desligar a tradução</string>
+    <string name="cd_backspace">Apagar</string>
+    <string name="cd_shift">Maiúscula</string>
+    <string name="cd_enter">Enter</string>
+</resources>
